@@ -66,7 +66,7 @@ An always-on Wi-Fi and MQTT status monitor for the **Raspberry Pi Pico W** using
 
 ## 3. Arduino Sketch Configuration & Upload
 
-1. Open `pico_w_adafruit_io_status.ino` in the Arduino IDE.
+1. Open `pico_w_adafruit_io_status_commented.ino` in the Arduino IDE.
 2. Update the configuration constants at the top of the file with your own details:
    ```cpp
    #define WLAN_SSID       "YOUR_WIFI_SSID"
