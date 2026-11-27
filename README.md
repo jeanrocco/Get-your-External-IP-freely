@@ -19,6 +19,7 @@ An always-on Wi-Fi and MQTT status monitor for the **Raspberry Pi Pico W** using
 ## Hardware & Software Requirements
 
 - **Board:** Raspberry Pi Pico W (2.4 GHz Wi-Fi required)
+- **Box:** One optional empty pill box, look at the picture :-)
 - **Arduino Board Core:** [Arduino-Pico Core by Earle F. Philhower, III](https://github.com/earlephilhower/arduino-pico)
 - **Library:** **Adafruit MQTT Library** (install via Arduino IDE **Sketch > Include Library > Manage Libraries...**)
 - **Cloud Account:** Free [Adafruit IO](https://io.adafruit.com/) account
