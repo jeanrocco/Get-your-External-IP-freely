@@ -1,5 +1,5 @@
 # Get-your-External-IP-freely
-Get you home external IP freely (No pun intended) with a Raspberry Pi Pico W and AdafruitIO
+Get you home external IP freely (No pun intended) with a Raspberry Pi Pico W and AdafruitIO, no need to pay for a domain registry.
 
 
 # Raspberry Pi Pico W — Always-On Adafruit IO Status Monitor
