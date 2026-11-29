@@ -1,5 +1,11 @@
-# Get-your-External-IP-freely
-Get you home external IP freely (No pun intended) with a Raspberry Pi Pico W and AdafruitIO, no need to pay for a domain registry.
+# Pico W On-Demand Public IP Tracker
+
+Fetch your home router's external IP address on demand for free using an affordable **Raspberry Pi Pico W** microcontroller and a free **Adafruit IO** dashboard—no paid dynamic DNS service or domain registrar (such as GoDaddy) required.
+
+## Overview
+
+Most residential internet providers assign dynamic public IP addresses that change unexpectedly, making it difficult to reach your home network remotely. This lightweight Arduino sketch runs on a Raspberry Pi Pico W and listens to an Adafruit IO dashboard button block; whenever you press the button, the Pico W fetches your router's current public IP address and publishes it straight back to your dashboard feed.
+
 
 
 # Raspberry Pi Pico W — Always-On Adafruit IO Status Monitor
