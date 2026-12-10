@@ -25,7 +25,7 @@
 #include <time.h>
 #include "Adafruit_MQTT.h"
 #include "Adafruit_MQTT_Client.h"
-//include "secrets_example.h"
+//#include "secrets_example.h"
 //
 // ============================================================================
 // 1. USER CONFIGURATION (Replace placeholders with your own credentials)
