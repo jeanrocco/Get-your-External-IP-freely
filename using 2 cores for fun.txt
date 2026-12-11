@@ -2,7 +2,7 @@
  * Raspberry Pi Pico W - Dual-Core Always-On Adafruit IO Status Monitor
  *
  * Architecture:
- *   - Core 0: Wi-Fi, NTP Time Sync & Verification, MQTT ("chalet-rouge"), HTTP WAN IP
+ *   - Core 0: Wi-Fi, NTP Time Sync & Verification, MQTT ("pico-status"), HTTP WAN IP
  *   - Core 1: Independent Hardware Watchdog Supervisor & Non-Blocking Status LED
  *
  * Setup:
@@ -45,8 +45,8 @@ enum CoreMsg : uint32_t {
 WiFiClient mqttWiFiClient;
 Adafruit_MQTT_Client mqtt(&mqttWiFiClient, AIO_SERVER, AIO_SERVERPORT, AIO_USERNAME, AIO_KEY);
 
-Adafruit_MQTT_Subscribe statusSub = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/chalet-rouge");
-Adafruit_MQTT_Publish statusPub   = Adafruit_MQTT_Publish(&mqtt, AIO_USERNAME "/feeds/chalet-rouge");
+Adafruit_MQTT_Subscribe statusSub = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/pico-status");
+Adafruit_MQTT_Publish statusPub   = Adafruit_MQTT_Publish(&mqtt, AIO_USERNAME "/feeds/pico-status");
 
 unsigned long lastPingTime = 0;
 const unsigned long PING_INTERVAL = 30000;
