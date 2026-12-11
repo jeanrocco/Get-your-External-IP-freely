@@ -4,7 +4,7 @@ Fetch your home router's external IP address and check your microcontroller's he
 
 ## Overview
 
-Most residential internet providers assign dynamic public IP addresses that change unexpectedly, making it difficult to reach your home network remotely. This lightweight Arduino sketch runs an always-on Wi-Fi and MQTT client on a Raspberry Pi Pico W using a single shared Adafruit IO feed ("pico-status" or "chalet-rouge" in the 'using 2 cores for fun' example). Whenever you press a button block on your Adafruit IO dashboard from anywhere in the world, the Pico W publishes its current local time, system uptime, local LAN IP, and public WAN IP straight back to your dashboard—while also providing automatic online and offline status alerts.
+Most residential internet providers assign dynamic public IP addresses that change unexpectedly, making it difficult to reach your home network remotely. This lightweight Arduino sketch runs an always-on Wi-Fi and MQTT client on a Raspberry Pi Pico W using a single shared Adafruit IO feed ("pico-status"). Whenever you press a button block on your Adafruit IO dashboard from anywhere in the world, the Pico W publishes its current local time, system uptime, local LAN IP, and public WAN IP straight back to your dashboard—while also providing automatic online and offline status alerts.
 
 ## Features
 
