@@ -1,5 +1,18 @@
 /*
  * Raspberry Pi Pico W - Dual-Core Always-On Adafruit IO Status Monitor
+ * 
+ * Pico W (RP2040): Uses two ARM Cortex-M0+ cores (Core 0 and Core 1 up to 133 MHz). 
+ * Both cores are symmetric 32-bit processors without a hardware floating-point unit (FPU).
+ *
+ * Pico 2 W (RP2350): Uses two ARM Cortex-M33 cores (up to 150 MHz) with hardware floating-point
+ * support and DSP instructions. (The RP2350 also contains two optional RISC-V Hazard3 cores,
+ * though only two cores can be active at any time.)
+ *
+ * This sketch is adapted from pico_w_adafruit_io_status_commented.ino to demonstrate dual-core
+ * execution on the Pico W's two ARM cores. While unnecessary for this simple task,
+ * offloading work to the second core could pay off once you add sensors, GPIO controls,
+ * or timing-sensitive routines.
+ *
  *
  * Architecture:
  *   - Core 0: Wi-Fi, NTP Time Sync & Verification, MQTT ("pico-status"), HTTP WAN IP
