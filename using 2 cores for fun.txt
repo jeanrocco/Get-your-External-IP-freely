@@ -163,7 +163,7 @@ void setup() {
   }
 
   // Register MQTT Last Will & Testament (LWT) and feed subscription
-  mqtt.will(AIO_USERNAME "/feeds/chalet-rouge", "PICO IS DOWN / NOT RESPONDING", 1, 1);
+  mqtt.will(AIO_USERNAME "/feeds/pico-status", "PICO IS DOWN / NOT RESPONDING", 1, 1);
   mqtt.subscribe(&statusSub);
 }
 
