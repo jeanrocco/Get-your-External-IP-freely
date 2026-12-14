@@ -9,7 +9,7 @@
  * though only two cores can be active at any time.)
  *
  * This sketch is adapted from pico_w_adafruit_io_status_commented.ino to demonstrate dual-core
- * execution on the Pico W's two ARM cores. While unnecessary for this simple task,
+ * programming and execution on the Pico W. While unnecessary for this simple task,
  * offloading work to the second core could pay off once you add sensors, GPIO controls,
  * or timing-sensitive routines.
  *
