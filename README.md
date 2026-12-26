@@ -1,10 +1,22 @@
-# Raspberry Pi Pico W — On-Demand Public IP & Status Monitor
+# Get Your External IP for Free (Raspberry Pi Pico W / 2 W)
 
-Fetch your home router's external IP address and check your microcontroller's health on demand for free using an affordable **Raspberry Pi Pico W** and a free **Adafruit IO** dashboard button—no paid dynamic DNS service or domain registrar (such as GoDaddy) required.
+A lightweight C++ project for the Raspberry Pi Pico W and Pico 2 W that retrieves your home's public IP address on demand—without paying for dynamic DNS services or static IP plans.
 
 ## Overview
 
-Most residential internet providers assign dynamic public IP addresses that change unexpectedly, making it difficult to reach your home network remotely. This lightweight Arduino sketch runs an always-on Wi-Fi and MQTT client on a Raspberry Pi Pico W using a single shared Adafruit IO feed ("pico-status"). Whenever you press a button block on your Adafruit IO dashboard from anywhere in the world, the Pico W publishes its current local time, system uptime, local LAN IP, and public WAN IP straight back to your dashboard—while also providing automatic online and offline status alerts.
+Most residential internet providers assign dynamic public IP addresses that change unexpectedly, making it difficult to reach your home network remotely. This lightweight Arduino sketch runs an always-on Wi-Fi and MQTT client on a Raspberry Pi Pico W / 2 W using a single shared Adafruit IO feed ("pico-status"). Whenever you press a button block on your Adafruit IO dashboard from anywhere in the world, the Pico W / 2 W  publishes its current local time, system uptime, local LAN IP, and public WAN IP straight back to your dashboard.
+
+## How It Works
+
+1. Connects to your local Wi-Fi network using the Raspberry Pi Pico W / 2 W.
+2. Queries a free IP lookup API (api.ipify.org) when requested to detect your current public IPv4 address.
+3. Sends the IP address and device status to your Adafruit IO dashboard so you can view it from anywhere.
+
+## Why Use This Project?
+
+• Zero Monthly Cost. Uses a free public endpoint (api.ipify.org) and a free cloud dashboard (Adafruit IO) to check your external IP address anytime.
+• No Port Forwarding Required. Runs safely behind your home router without exposing local ports to the internet.
+• On-Demand & Lightweight. Built specifically for the Pico W / 2 W wireless stack to fetch and display your current public IP whenever you trigger a check.
 
 ## Features
 
