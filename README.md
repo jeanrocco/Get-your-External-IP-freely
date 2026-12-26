@@ -14,9 +14,9 @@ Most residential internet providers assign dynamic public IP addresses that chan
 
 ## Why Use This Project?
 
-• Zero Monthly Cost. Uses a free public endpoint (api.ipify.org) and a free cloud dashboard (Adafruit IO) to check your external IP address anytime.
-• No Port Forwarding Required. Runs safely behind your home router without exposing local ports to the internet.
-• On-Demand & Lightweight. Built specifically for the Pico W / 2 W wireless stack to fetch and display your current public IP whenever you trigger a check.
+* Zero Monthly Cost. Uses a free public endpoint (api.ipify.org) and a free cloud dashboard (Adafruit IO) to check your external IP address anytime.
+* No Port Forwarding Required. Runs safely behind your home router without exposing local ports to the internet.
+* On-Demand & Lightweight. Built specifically for the Pico W / 2 W wireless stack to fetch and display your current public IP whenever you trigger a check.
 
 ## Features
 
